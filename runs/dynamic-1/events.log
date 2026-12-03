@@ -1,0 +1,12 @@
+2026-12-03T03:14:49.180605920Z log begins
+2026-12-03T03:18:02.395991620Z EPLB load window: 32 slots collected, 0 slots with active ranks dropped
+2026-12-03T03:18:17.882792300Z Ascend async EPLB cycle committed: model=/model mean=1.6112->1.2644 p95=1.9754->1.5408 changed_layers=45 rank_transfers=4364 cross_node_transfers=0
+2026-12-03T03:18:38.278721100Z EPLB load window: 32 slots collected, 0 slots with active ranks dropped
+2026-12-03T03:18:53.860798260Z Ascend async EPLB cycle committed: model=/model mean=1.5235->1.1316 p95=1.7487->1.2617 changed_layers=47 rank_transfers=4452 cross_node_transfers=0
+2026-12-03T03:19:14.151850690Z EPLB load window: 32 slots collected, 0 slots with active ranks dropped
+2026-12-03T03:19:29.961616220Z Ascend async EPLB cycle committed: model=/model mean=1.5975->1.1010 p95=1.7656->1.1966 changed_layers=48 rank_transfers=4413 cross_node_transfers=0
+2026-12-03T03:19:51.965167820Z EPLB load window: 32 slots collected, 0 slots with active ranks dropped
+2026-12-03T03:20:05.316768580Z Ascend async EPLB cycle committed: model=/model mean=1.4115->1.0889 p95=1.6562->1.3333 changed_layers=40 rank_transfers=3901 cross_node_transfers=0
+2026-12-03T03:20:25.710781470Z EPLB load window: 32 slots collected, 0 slots with active ranks dropped
+2026-12-03T03:20:35.306156340Z Ascend async EPLB cycle committed: model=/model mean=1.3311->1.2654 p95=1.5970->1.5364 changed_layers=27 rank_transfers=2567 cross_node_transfers=0
+2026-12-03T03:20:35.306156340Z log ends

@@ -1,0 +1,4 @@
+2026-12-03T03:59:05.698552810Z log begins
+2026-12-03T04:02:35.894426940Z EPLB load window: 32 slots collected, 0 slots with active ranks dropped
+2026-12-03T04:02:49.274453150Z Ascend async EPLB cycle committed: model=/model mean=1.7455->1.5757 p95=2.0166->1.8333 changed_layers=38 rank_transfers=150 cross_node_transfers=0
+2026-12-03T04:03:33.813319530Z log ends
